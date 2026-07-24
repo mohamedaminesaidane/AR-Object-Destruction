@@ -1,0 +1,2 @@
+C:\Users\moham\Documents\4IA\4IA1\Semestre2\XR\cube_mini_project\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+C:\Users\moham\Documents\4IA\4IA1\Semestre2\XR\cube_mini_project\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt
