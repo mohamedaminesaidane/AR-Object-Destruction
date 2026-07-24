@@ -2,7 +2,7 @@
 
 An Android AR playground built with Unity's AR Foundation and the XR Interaction Toolkit. Point your phone at a real-world surface, build a scene out of placeable primitives (cubes, planes, spheres, and more), then blow it all up with a grenade and rack up points for how far you send everything flying.
 
-![App Screenshot](screenshot.png)
+![App Screenshot](exemple.jpg)
 
 ## How It Works
 
